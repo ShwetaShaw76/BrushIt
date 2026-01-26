@@ -1,5 +1,13 @@
-<script setup></script>
+<script setup>
+    import Topbar from './Topbar.vue';
+</script>
 
-<template></template>
+<template>
+    <div class="screen">
+    <Topbar></Topbar>
+    </div>
+</template>
 
-<style scoped></style>
+<style scoped>
+
+</style>
